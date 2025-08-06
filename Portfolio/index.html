@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <style>
+      body {
+        margin: 0;
+      }
+      .banner {
+        background-image: url("https://plus.unsplash.com/premium_photo-1661877737564-3dfd7282efcb?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y29kaW5nfGVufDB8fDB8fHww");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        height: 300px;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2em;
+        text-shadow: 2px 2px 5px black;
+      }
+      .content {
+        padding: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="banner">Project html and css! <img src="profile.jpg" alt="profile" width="50px" height="50px"></div>
+    <div class="content">
+       <header>
+        <nav class="nav__bar" id="navbar">
+            <ul>
+                <li><a class="nav__links" href="#welcome-section">About</a></li>
+                <li><a class="nav__links" href="#projects">Work</a></li>
+                <li><a class="nav__links" href="#contact">Contact</a></li>
+                <li><a class="nav__links" href="#supports">supports</a></li>
+            </ul>
+
+            
+            <div class="background"></div>
+        </nav>
+
+        <section class="section__first" id="welcome-section">
+
+            <h1 class="section__h1">Hi! I am Azish Khulakpam</h1>
+            <p class="section__p">A frontend developer</p>
+            <h1>Objectives: To create and enhance our knowledge,skill and performance.</h1>
+        </section>
+    </header>
+
+    <main>
+        <section class="section__projects" id="projects">
+            <h2>These are some of my projects</h2>
+            <div class="projects__div">
+                <a href="Screenshot (1).png" target="_blank" class="project-tile">
+                    <img class="projects__images" src="Screenshot (1).png">
+                    <p class="projects__p">css class 1(border)</p>
+                </a>
+                <a href="Screenshot (2).png" target="_blank" class="project-tile">
+                    <img class="projects__images" src="Screenshot (2).png">
+                    <p class="projects__p">Css class 2(border)</p>
+                </a>
+                <a href="Screenshot (3).png" target="_blank" class="project-tile">
+                    <img class="projects__images" src="Screenshot (3).png">
+                    <p class="projects__p">Css class</p>
+                </a>
+                <a href="Screenshot (4).png" target="_blank" class="project-tile">
+                    <img class="projects__images" src="Screenshot (4).png">
+                    <p class="projects__p">css class 4(border)</p>
+                </a>
+                <a href="Screenshot (5).png" target="_blank" class="project-tile">
+                    <img class="projects__images" src="Screenshot (5).png">
+                    <p class="projects__p">Ags viewer</p>
+                </a>
+                
+            </div>
+            <div class="div__button">
+                <button class="projects__button">Show all &nbsp;&nbsp;></button>
+            </div>
+        </section>
+    </main>
+
+    <section class="section__contact" id="contact">
+        <div class="contact__header">
+            <h2 class="contact__h2">Let's work together...</h2>
+            <p class="contact__p">We are team</p>
+        </div>
+        <div class="contact__links">
+            <a href="https://www.instagram.com/khulakpam_azish_alam?igsh=b2Vmem56ejE3M2F5" id="profile-link" target="_blank">instagram</a>
+            <a href="https://github.com/Azishkh/Assignment.git" id="profile-link" target="_blank">Github</a>
+            <a href="https://www.Facebook.com/profile.php?id=61553260298590" id="profile-link" target="_blank">Facebook</a>
+        </div>
+    </section>
+
+    <section class="section__contact" id="supports">
+<div class="contact__links">
+    <a href="https://www.instagram.com/khulakpam_azish_alam?igsh=b2Vmem56ejE3M2F5" target="_blank"">for your supports</a>"></a>
+</div>
+    </section>
+    <footer class="footer">
+        <p class="wrap inline">**This is my first project....</p>
+        <p class="wrap inline">&copy; Created for <a class="footer__link" href="">students</a></p>
+    </footer>
